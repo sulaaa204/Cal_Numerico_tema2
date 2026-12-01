@@ -19,7 +19,7 @@ Os arquivos estão na pasta `dados`: A1.txt, b1.txt, A2.txt e b2.txt.
 Matrizes: uma linha por linha da matriz. Vetores: um valor por linha.
 Valores podem ser separados por espaços, vírgulas ou ponto e vírgula.
 
-## Diagrama de módulos 
+## Diagrama de Classes
 
 
 ## Observação sobre o ponto central
