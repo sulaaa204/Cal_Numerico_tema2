@@ -22,7 +22,7 @@ Valores podem ser separados por espaços, vírgulas ou ponto e vírgula.
 
 ## Diagrama de Classes
 
-![Diagrama de Classes](imagens/diagrama_de_Classes.png))
+![Diagrama de Classes](imagens/diagrama_de_Classes.png)
 
 
 ## Observação sobre o ponto central
