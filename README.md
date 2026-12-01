@@ -19,11 +19,9 @@ Os arquivos estão na pasta `dados`: A1.txt, b1.txt, A2.txt e b2.txt.
 Matrizes: uma linha por linha da matriz. Vetores: um valor por linha.
 Valores podem ser separados por espaços, vírgulas ou ponto e vírgula.
 
-<<<<<<< HEAD
-
 
 ## Diagrama de Classes
- ![Diagrama de Classes](Cal_Numerico_tema2/imagens/diagrama_de_Classes.jpg)
+ ![Diagrama de Classes](Cal_Numerico_tema2/imagens/diagrama_de_Classes.png)
 
 
 ## Observação sobre o ponto central
