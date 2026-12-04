@@ -21,8 +21,8 @@ def main():
     amostras = ordenar_pontos(pontos, poluicoes)
 
     print("Pontos amostrais e poluição (ordenados):")
-    for x, y in amostras:
-        print(f"Ponto x = {x:.6f} | Poluição = {y:.6f}")
+    for i, (x, y) in enumerate(amostras):
+        print(f"x{i} = {x:.6f} | Poluição = {y:.6f}")
 
     # Interpretação adotada: cidade no ponto médio entre os extremos amostrais.
     cidade = (amostras[0][0] + amostras[-1][0]) / 2
